@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.1.10+local.1
+
+Local variant, based on upstream `0.1.10`. Upstream history is preserved below.
+
+### Fixed
+- Register the session status route with `requestBody: 'buffered'` instead of `'none'` so the web client receives the status payload; the header chip no longer stays at "no recent test results".
+
+### Added
+- `panel/`: companion plugin `dsh-test-pilot-panel@0.1.3` registering a **Test Pilot** entry in `sidebar.panellist` and reading/writing the `dsh-test-pilot` block of the profile `cordis.patch.yml` (`/api/dsh-test-pilot-panel/config`).
+- `scripts/pack-panel.mjs` and `npm run pack:panel` to produce `panel.tgz` for local installation.
+
+### Changed
+- `package.json` marked `private`, repository metadata points at this repo, `test` script reduced to syntax checks (upstream test fixtures are not vendored here).
+
 ## 0.1.10
 
 ### Added
